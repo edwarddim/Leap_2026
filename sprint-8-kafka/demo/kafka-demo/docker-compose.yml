@@ -1,0 +1,8 @@
+# Single Kafka broker running in KRaft mode (no ZooKeeper needed).
+# The official apache/kafka image listens on localhost:9092 by default.
+services:
+  kafka:
+    image: apache/kafka:3.8.0
+    container_name: kafka
+    ports:
+      - "9092:9092"

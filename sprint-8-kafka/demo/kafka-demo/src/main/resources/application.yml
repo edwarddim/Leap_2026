@@ -1,0 +1,29 @@
+server:
+  port: 8080
+
+# Custom properties for the demo
+app:
+  topic:
+    name: demo-orders      # the topic producers write to and consumers read from
+    partitions: 1          # a single partition => strict ordering of all messages
+
+spring:
+  kafka:
+    bootstrap-servers: localhost:9092
+
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+      acks: all            # wait until the broker has durably stored the message
+
+    consumer:
+      group-id: demo-consumer-group
+      auto-offset-reset: earliest   # a brand-new group starts from the first message in the topic
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+
+logging:
+  level:
+    root: WARN
+    com.example.kafkademo: INFO
+    org.springframework.boot.web.embedded.tomcat: INFO
