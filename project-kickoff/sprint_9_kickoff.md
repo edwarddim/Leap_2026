@@ -3,10 +3,9 @@
 ## Project Notes
  - Last week of project work, think of this week as the last week to implement features
  - Start with an audit, prioritise ruthlessly
-
-## What to present to the class
-- A status against the business requirements spec: what's solid, what's partial, what
-  you deliberately didn't get to and why, shown from the traceability matrix.
-- If you built one, the additional capability from BR-18 and the reasoning behind choosing it.
-- The open defects, and which of them you'd ship with.
-- An updated backlog and risk list, this is your last checkpoint before deployment.
+ - Mock walk-throughs on Friday(This is not a presentation)
+  
+## Suggested Week
+ - Start with an audit. Walk BR-01 through BR-18, and the service expectations in section 9, as a team, and mark each one done, partial, or not started, against what's actually running right now, not what a backlog item says.
+ - Prioritise ruthlessly. Close the highest-priority gaps first, Must before Should before Could, rather than whichever is more interesting to build.
+ - Integration test the whole platform together, place an order end to end through the real UI against the real services, and see where it actually breaks.
